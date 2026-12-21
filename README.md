@@ -32,6 +32,7 @@ PostgreSQL database for EventHive, an event and ticket booking platform. Organiz
 | Users attend events | M:N | M:N | Implemented through `bookings`, which also holds tickets, price and status. |
 
 ## ERD
+![EventHive ERD](erd.png)
 ERD: https://drive.google.com/file/d/17SYXXIRMFWLb_QlpAl3Lbv9WV8ImlzWO/view?usp=sharing 
 
 ## queries.sql Explanation
